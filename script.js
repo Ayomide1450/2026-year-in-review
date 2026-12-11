@@ -12,56 +12,56 @@ const moments = [
   {
     date: "January 2026",
     tag: "FRESH START",
-    title: "Set the tone for the year",
-    text: "I started 2026 with a clear intention: do fewer things, but do them with heart. That one decision shaped everything after.",
+    title: "Chose progress over perfection",
+    text: "I kicked off 2026 with one simple promise: show up, even on the messy days. That small decision set the tone for everything that followed.",
     theme: "lime"
   },
   {
     date: "March 2026",
-    tag: "GROWTH",
-    title: "Learned something the hard way",
-    text: "A challenge pushed me out of my comfort zone. It wasn't easy, but it taught me more than any easy win could have.",
-    theme: "pink"
-  },
-  {
-    date: "May 2026",
-    tag: "WIN",
-    title: "A win I’ll never forget",
-    text: "One of those moments where the work finally paid off. I let myself be proud — and I’m keeping that energy.",
+    tag: "NEW SKILL",
+    title: "Spent 30 days learning something new",
+    text: "I finally started the skill I'd been putting off. Thirty days of small effort reminded me that consistency can change more than motivation ever could.",
     theme: "cyan"
   },
   {
+    date: "May 2026",
+    tag: "BIG WIN",
+    title: "Finished something that mattered",
+    text: "After the doubt and the late nights, I shipped it. That quiet \"I did it\" moment made every hard step worth it.",
+    theme: "pink"
+  },
+  {
     date: "July 2026",
-    tag: "ADVENTURE",
-    title: "A memory that felt like summer",
-    text: "A day/place/people that reminded me life is bigger than my to-do list. Replace this with your favorite 2026 adventure.",
+    tag: "CORE MEMORY",
+    title: "A day that felt like sunshine",
+    text: "Good laughs, good people, no rush. A simple day that became one of those memories I'll replay long after the year ends.",
     theme: "orange"
   },
   {
     date: "September 2026",
-    tag: "PEOPLE",
-    title: "The people who made it better",
-    text: "The real highlight was who I got to share the year with. Old friends, new faces, and the ones who always show up.",
-    theme: "pink"
-  },
-  {
-    date: "November 2026",
-    tag: "LESSON",
-    title: "The lesson I’m taking with me",
-    text: "I learned to trust the process, celebrate small progress, and be kinder to myself on the messy days.",
+    tag: "GROWTH",
+    title: "Said yes to something scary",
+    text: "I stepped outside my comfort zone and tried anyway. The other side of fear had more to teach me than playing it safe ever did.",
     theme: "lime"
   },
   {
+    date: "November 2026",
+    tag: "PEOPLE",
+    title: "Made time for the ones who matter",
+    text: "The best parts of 2026 weren't things — they were the conversations, the support, and the people who made the year feel lighter.",
+    theme: "pink"
+  },
+  {
     date: "December 2026",
-    tag: "GRATEFUL",
-    title: "Ending the year with gratitude",
-    text: "Looking back, it wasn’t perfect — but it was real, it was mine, and I’m grateful for every chapter.",
+    tag: "GRATITUDE",
+    title: "Ended the year proud",
+    text: "I didn't get everything right, but I grew, I learned, and I kept going. That's a year worth celebrating.",
     theme: "cyan"
   }
 ];
 
 // Optional: personalize the closing quote
-const closingQuote = "I didn't do everything perfectly, but I kept going — and that made all the difference.";
+const closingQuote = "I didn't do everything perfectly, but I kept showing up — and that changed everything.";
 
 /* ---- Render moments ---- */
 const grid = document.getElementById('momentsGrid');
