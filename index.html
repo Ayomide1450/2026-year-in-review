@@ -1,0 +1,107 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My 2026 Year in Review</title>
+  <meta name="description" content="A personal 2026 year in review — the moments, wins, and lessons that made the year." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="brand">2026 // WRAPPED</div>
+    <button class="share-btn" id="copyLinkBtn" type="button" aria-label="Copy page link">Copy link</button>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <p class="eyebrow reveal">YOUR YEAR, LOUD AND PROUD</p>
+      <h1 class="reveal">
+        <span class="line">My 2026</span>
+        <span class="line accent">Year in Review.</span>
+      </h1>
+      <p class="hero-lead reveal">A handful of moments that made this year mine. The small wins, the big leaps, and the memories I want to keep.</p>
+      <div class="hero-meta reveal">
+        <div class="meta-pill"><span class="meta-num" id="momentCount">8</span> moments</div>
+        <div class="meta-pill"><span class="meta-num">12</span> months</div>
+        <div class="meta-pill"><span class="meta-num">1</span> story worth sharing</div>
+      </div>
+      <a class="scroll-cue reveal" href="#moments">
+        <span>Scroll the highlights</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14m0 0 5-5m-5 5-5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+      <div class="hero-shape hero-shape-a" aria-hidden="true"></div>
+      <div class="hero-shape hero-shape-b" aria-hidden="true"></div>
+    </section>
+
+    <section class="stats section" aria-label="Year stats">
+      <div class="section-label">THE VIBE CHECK</div>
+      <div class="stats-grid">
+        <article class="stat-card reveal">
+          <p class="stat-label">Top mood</p>
+          <p class="stat-value">Building</p>
+          <p class="stat-note">More making, less overthinking.</p>
+        </article>
+        <article class="stat-card reveal">
+          <p class="stat-label">Biggest win</p>
+          <p class="stat-value">Showed up</p>
+          <p class="stat-note">Consistency beat motivation.</p>
+        </article>
+        <article class="stat-card reveal">
+          <p class="stat-label">Plot twist</p>
+          <p class="stat-value">New doors</p>
+          <p class="stat-note">The best plans were unplanned.</p>
+        </article>
+        <article class="stat-card reveal">
+          <p class="stat-label">Song of the year</p>
+          <p class="stat-value">On repeat</p>
+          <p class="stat-note">Replace this with your real anthem.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="moments section" id="moments">
+      <div class="section-head">
+        <div>
+          <div class="section-label">TOP MOMENTS</div>
+          <h2 class="section-title">The highlights that <span class="accent">defined 2026.</span></h2>
+        </div>
+        <p class="section-note">Each moment gets its own screen. Swap in your real memories in <code>script.js</code>.</p>
+      </div>
+      <div class="moments-grid" id="momentsGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="quote section">
+      <div class="quote-card reveal">
+        <div class="section-label">A NOTE TO MY FUTURE SELF</div>
+        <blockquote id="closingQuote">"I didn't do everything perfectly, but I kept going — and that made all the difference."</blockquote>
+        <p class="quote-by">— you, at the end of 2026</p>
+      </div>
+    </section>
+
+    <section class="closing section">
+      <div class="closing-inner reveal">
+        <p class="eyebrow">THAT'S A WRAP</p>
+        <h2>Same me. <span class="accent">New chapter.</span></h2>
+        <p class="hero-lead">Here's to the moments we made and the ones still coming. 2027, your turn.</p>
+        <div class="closing-actions">
+          <button class="share-btn primary" id="shareBtn" type="button">Share this page</button>
+          <a class="ghost-btn" href="#top">Back to top</a>
+        </div>
+        <p class="share-status" id="shareStatus" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Made with heart for 2026.</span>
+    <span class="footer-right">Edit the highlights in <code>script.js</code> to make it yours.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
